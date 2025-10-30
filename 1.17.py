@@ -1,0 +1,13 @@
+a = int(input())
+b = int(input())
+x = int(input())
+y = int(input())
+
+print("a) 2 кг")
+print("  13 17")
+print()
+print(f"б) {a} 1")
+print(f"  19 {b}")
+print()
+print(f"в) {x} {y}")
+print(f"  5 {y}")

@@ -1,0 +1,5 @@
+print("Введите три числа:")
+num1 = input("Первое число: ")
+num2 = input("Второе число: ")
+num3 = input("Третье число: ")
+print(num1, num2, num3, sep='  ')
